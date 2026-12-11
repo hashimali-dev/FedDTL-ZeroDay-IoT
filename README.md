@@ -26,6 +26,7 @@ Place them under `<work>/.cache/` as `ton_iot_train_test_network.csv` and `cic_r
 | `code/fedzd6.py`, `code/jobs6.py`, `code/analysis_v6.py` | post hoc analyses: cross-testbed federation (E4), ablations, label skew, window test |
 | `code/plan_v6.md`, `code/plan_v6.sha256` | plan for the post hoc analyses and the hashes recorded before those runs |
 | `code/msp_run.py`, `code/msp_gate.py`, `code/msp_analysis.py` | post hoc MSP and energy baselines: exact re-run of E1 with logit-based scores, reproducibility check, statistics |
+| `code/msp_diag.py`, `code/msp_diag_analysis.py` | diagnostic re-run (seed 0): share of records predicted as an attack class |
 | `code/msp_plan.md`, `code/msp_plan.sha256` | plan for the MSP and energy analysis, recorded before its results were inspected |
 
 Python 3.11, PyTorch (CPU), scikit-learn, pandas, scipy and statsmodels; `environment.lock.json` lists the exact versions.
