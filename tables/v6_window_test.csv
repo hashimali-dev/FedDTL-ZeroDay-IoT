@@ -1,0 +1,9 @@
+,original (E1),original (E1),pseudo-100 windows,pseudo-100 windows,without Number,without Number
+fam,mirai,volumetric,mirai,volumetric,mirai,volumetric
+method,,,,,,
+central,0.979,0.9276,0.9994,0.9868,0.979,0.9275
+fedavg,0.9381,0.8977,0.9988,0.9775,0.9329,0.9273
+feddtl,0.974,0.9205,0.9997,0.9832,0.944,0.9152
+fedprox,0.9594,0.9123,0.9986,0.9819,0.9214,0.9289
+local,0.955,0.9209,0.997,0.9827,0.9492,0.9223
+rf_fused,0.8691,0.9072,0.9997,0.9915,0.8691,0.9071

@@ -1,0 +1,7 @@
+method,ddos,dos
+fedavg,0.9392,0.9497
+fedavg_union,0.9319,0.9385
+feddtl,0.9462,0.9375
+fedprox,0.9439,0.9571
+local,0.9469,0.9362
+rf_fused,0.931,0.8973

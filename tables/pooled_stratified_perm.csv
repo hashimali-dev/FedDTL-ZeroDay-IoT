@@ -1,0 +1,9 @@
+,B,folds,stat_mean_of_dataset_means,trailed,n,p_perm,p_holm
+0,fedprox,12 folds,-0.0764,8,12,0.0223,0.0892
+1,fedprox,10 folds (no artefact folds),-0.0753,7,10,0.0396,0.1189
+2,fedavg_union,12 folds,-0.0658,8,12,0.0497,0.0994
+3,fedavg_union,10 folds (no artefact folds),-0.0634,7,10,0.0839,0.1189
+4,rf_fused,12 folds,-0.0787,10,12,0.0324,0.0972
+5,rf_fused,10 folds (no artefact folds),-0.0949,10,10,0.0024,0.0096
+6,local,12 folds,-0.0267,9,12,0.1329,0.1329
+7,local,10 folds (no artefact folds),-0.0305,9,10,0.0425,0.1189

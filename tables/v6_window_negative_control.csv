@@ -1,0 +1,9 @@
+,original (E1),original (E1),pseudo-100 windows,pseudo-100 windows
+fam,recon,spoofing,recon,spoofing
+method,,,,
+central,0.2685,0.0853,0.442,0.2578
+fedavg,0.2558,0.0706,0.3994,0.1845
+feddtl,0.2529,0.0685,0.4218,0.2139
+fedprox,0.2644,0.069,0.3935,0.2189
+local,0.2664,0.072,0.4265,0.1983
+rf_fused,0.275,0.0935,0.4232,0.2841

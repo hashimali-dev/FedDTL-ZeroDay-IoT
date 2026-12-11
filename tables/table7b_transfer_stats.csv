@@ -1,0 +1,11 @@
+,A,B,metric,mean_diff,ci_lo,ci_hi,wins,p,p_holm
+0,feddtl,feddtl_noproto,zd_dr@1,-0.0784,-0.2053,0.0354,2,0.3125,0.9375
+1,feddtl,feddtl_intra,zd_dr@1,0.0556,0.0068,0.125,4,0.125,0.625
+2,feddtl,local,zd_dr@1,-0.0487,-0.132,0.0366,2,0.3125,0.9375
+3,feddtl,fedavg,zd_dr@1,-0.1246,-0.2837,0.0222,1,0.2188,0.875
+4,feddtl,fedavg_union,zd_dr@1,-0.1139,-0.2316,-0.0066,2,0.3125,0.9375
+5,feddtl,feddtl_noproto,zd_auroc,-0.0358,-0.0582,-0.0078,1,0.0938,0.4688
+6,feddtl,feddtl_intra,zd_auroc,0.0104,-0.0206,0.0413,4,0.5625,1.0
+7,feddtl,local,zd_auroc,0.0014,-0.0473,0.0575,2,1.0,1.0
+8,feddtl,fedavg,zd_auroc,-0.0527,-0.0861,-0.0174,1,0.0938,0.4688
+9,feddtl,fedavg_union,zd_auroc,-0.062,-0.1297,0.003,2,0.3125,0.9375

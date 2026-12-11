@@ -1,0 +1,17 @@
+Attack_type,records,unique_all_columns,unique_after_removing_identifiers
+Normal,24301,24301,396
+DDoS_UDP,14498,14498,1
+DDoS_ICMP,14090,14090,1
+Ransomware,10925,10925,32
+DDoS_HTTP,10561,10561,126
+SQL_injection,10311,10311,163
+Uploading,10269,10269,27
+DDoS_TCP,10247,10247,2
+Backdoor,10195,10195,119
+Vulnerability_scanner,10076,10076,730
+Port_Scanning,10071,10071,5
+XSS,10052,10052,44
+Password,9989,9989,17
+MITM,1214,400,116
+Fingerprinting,1001,1001,5
+Total,157800,156986,1784

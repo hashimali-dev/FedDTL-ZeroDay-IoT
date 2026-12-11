@@ -1,0 +1,7 @@
+,dataset,variant,feddtl,other,diff,feddtl_higher,p,p_holm
+0,TON_IoT,feddtl_lam0,0.2871,0.302,-0.0149,0,0.0625,0.1875
+1,TON_IoT,feddtl_bbonly,0.2871,0.2694,0.0177,4,0.4375,0.875
+2,TON_IoT,fedproto,0.2871,0.3196,-0.0325,2,0.4375,0.875
+0,CICIoT2023,feddtl_lam0,0.4008,0.4002,0.0006,2,0.8438,1.0
+1,CICIoT2023,feddtl_bbonly,0.4008,0.4077,-0.0069,2,0.3125,0.9375
+2,CICIoT2023,fedproto,0.4008,0.3997,0.001,3,0.8438,1.0

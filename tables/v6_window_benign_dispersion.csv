@@ -1,0 +1,8 @@
+,feature,sd_original,sd_pseudo100
+0,Tot sum,1.2,0.734
+1,Max,1.369,0.884
+2,Header_Length,0.277,0.189
+3,Rate,1.496,1.53
+4,syn_flag_number,0.04,0.02
+5,ack_flag_number,0.148,0.1
+6,TCP,0.143,0.096

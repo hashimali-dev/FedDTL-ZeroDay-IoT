@@ -1,0 +1,5 @@
+,A,B,metric,mean_diff,ci_lo,ci_hi,wins,p,p_holm
+0,feddtl,feddtl_noproto,zd_dr@1,-0.0139,-0.0776,0.0256,4,0.5,1.0
+1,feddtl,feddtl_intra,zd_dr@1,0.0204,-0.0258,0.0688,4,0.5625,1.0
+2,feddtl,feddtl_noproto,zd_auroc,-0.0351,-0.0749,-0.0049,1,0.1562,0.625
+3,feddtl,feddtl_intra,zd_auroc,-0.0021,-0.0244,0.0161,3,0.8438,1.0

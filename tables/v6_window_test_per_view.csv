@@ -1,0 +1,10 @@
+,pseudo-100 windows,pseudo-100 windows,pseudo-100 windows,pseudo-100 windows,pseudo-100 windows,pseudo-100 windows,without Number,without Number,without Number,without Number,without Number,without Number
+fam,mirai,mirai,mirai,volumetric,volumetric,volumetric,mirai,mirai,mirai,volumetric,volumetric,volumetric
+view,A,B,C,A,B,C,A,B,C,A,B,C
+method,,,,,,,,,,,,
+central,0.9985,0.9999,1.0,0.9617,0.9997,0.999,0.9379,0.999,1.0,0.7864,0.9969,0.9994
+fedavg,0.9963,1.0,1.0,0.9498,0.9977,0.985,0.7991,0.9997,1.0,0.7933,0.989,0.9995
+feddtl,0.999,1.0,1.0,0.9724,0.9987,0.9787,0.8321,1.0,1.0,0.8018,0.9542,0.9896
+fedprox,0.9959,1.0,1.0,0.9593,0.9973,0.989,0.7649,0.9994,1.0,0.7981,0.989,0.9996
+local,0.9988,1.0,0.9921,0.966,0.9984,0.9838,0.8477,1.0,0.9999,0.7968,0.9774,0.9926
+rf_fused,0.9992,1.0,1.0,0.9778,0.9992,0.9974,0.6723,0.9349,1.0,0.7249,0.9969,0.9996
